@@ -1,4 +1,4 @@
-### Hi, I'm Abdelrahman 👋
+### Hi, I'm Abdul 👋
 
 AI software developer at The Ohio State University, working on applied AI in medicine. I also contribute to cloud-native infrastructure for AI workloads, and I'm a member of the Kubernetes organization (`kubernetes-sigs`).
 
